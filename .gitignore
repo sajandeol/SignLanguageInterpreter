@@ -2,10 +2,6 @@
 .DS_store
 
 # Ignore node_modules folder
-Script
-Lib
-Include
-Share
 data
 model.p
 data.pickle
